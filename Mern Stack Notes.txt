@@ -1,0 +1,20 @@
+Mern Stack Notes
+
+
+
+git config --global user.name "clnton7007" 
+git config --global user.email "clintonghosh777@gmail.com" 
+
+git config --global color.ui auto
+
+Mantory Commands:
+>> git inti
+
+To make a remote connection for the application
+>> git remote add origin https://github.com/clinton7007/Git-Demo.git
+
+
+To create a pull request from the GitHub to terminal
+open visual code>>open new terminal
+
+git pull origin main
